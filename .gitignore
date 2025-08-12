@@ -1,0 +1,36 @@
+# Gradle
+.gradle/
+build/
+gradle-app.setting
+!gradle-wrapper.jar
+!gradle-wrapper.properties
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Environment variables (contains sensitive API keys)
+.env.local
+.env.production
+
+# Temporary files
+*.tmp
+*.temp
+dependencies.txt
+
+# Java
+*.class
+*.jar
+!gradle-wrapper.jar
+target/
